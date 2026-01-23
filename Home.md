@@ -12,6 +12,7 @@
 - Selling Meals to Villagers
 - Selling Fishes to Sam
 - Quest rewards for collection progress
+- Complete automation challenges for food items from Create and Create Confectionary
 
 ## Quality of life
 - Building material duplication with Miles Tickets
