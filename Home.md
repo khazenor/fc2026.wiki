@@ -1,1 +1,31 @@
-Welcome to the fc2026 wiki!
+# Farming Crossing 6: 
+## Core mechanics
+- Collection quests for flora, animals, minerals, cooking, and fishing
+- Building prompts with random block palettes
+- Quest line to guide you through pack consisting of collections, achievements, and inviting npc's
+- 17 modpack specific npc's to invite your world with custom background and dialogs
+- Npc's with products for sell that cycles every 10 mins
+- Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
+
+## Earning Tickets
+- Selling Meals to Villagers
+- Selling Fishes to Sam
+- Quest rewards for collection progress
+
+## Quality of life
+- Building material duplication with Miles Tickets
+- Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a sawmill or a stonecutter
+- Ability to smith non-diamond tools and armors to diamond tier
+- Mushroom can be used a meat replacement
+
+## Visual
+- Minecraft villagers look like animal villagers
+
+## Links
+- If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
+- You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
+
+## Credits
+- Music customization credits to Az
+- Animal Villagers textures adopted with permission from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
+- Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
