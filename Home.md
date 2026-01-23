@@ -5,6 +5,7 @@
 - Quest line to guide you through pack consisting of collections, achievements, and inviting npc's
 - 17 modpack specific npc's to invite your world with custom background and dialogs
 - Npc's with products for sell that cycles every 10 mins
+- Challenges to automate various food items from Create and Create Confectionary
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 
 ## Earning Tickets
