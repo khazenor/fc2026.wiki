@@ -31,6 +31,7 @@
 - Music customization credits to Az
 - Animal Villagers textures adopted with permission from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
 - Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
+- Npc stories and dialogs are edited by Cedar
 ### Other Music:
 - Ambiance guitar X1 - Ambiance music track,
   - Electronic music track,by Frankum & Frankumjay.
