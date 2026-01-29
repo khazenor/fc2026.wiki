@@ -1,3 +1,82 @@
+# Farming Crossing 6 v0.0.4
+## Mods removed 
+- better third person
+- superior stonecutter
+- domum ornamuentum
+## Mods Added:
+- better title screen
+- better tridents
+- bridging mod
+- carryon
+- connected glass
+- cycle painting
+- double doors
+- easy anvils
+- everything copper
+- explorerers compass
+- forgiving void
+- framed blocks
+- ShoulderSurfing
+- glass breaker
+- glassential
+- ring of teleport
+- grind enchantments
+- horses can swim
+- more enchantment info
+- natures compass
+- tiny coal
+- too many paintings
+- trade cycling
+- trash cans
+- shulkerboxtooltip
+- citresewn
+- open parties and claims
+- ender chests
+- mcw-bridges
+- mcw-windows
+- mcw-doors
+- mcwbyg-neoforge
+- mcw-fences
+- mcw-trapdoors
+- mcw-roofs
+- mcw-lights
+- mcw-stairs
+## Fixes:
+- fix moa electronic blocks not dropping their items
+- everything is copper items should work with create copper nuggets
+- update controllable easy action keybinds
+- fix furniture cutting for dark oak not working on server
+- fix fishing upgrade deleting hooks and strings
+- Roasted Buffalo Ham should now be craftable
+- fix fish tank not dropping themselves and not dropping their contained fishes
+## QoL:
+- You can craft 9 lantern and copper lanterns using ingots and torches
+## Config:
+- Disable crafting of ring of teleport (make it only accessible in quests)
+## Quests:
+- Add repeatable quest for building bundles
+- Added some more story drafts
+- Added wiki link and an "ask for donations" link when player reached mid game. 
+- Added one more building bundle to the random bundle reward
+- some minor fixes
+- Lower Sam's Move in requirement from 10 unique fishes caught to 5
+## FC Features
+- Sam
+  - now buys some special fish at 4 tix each
+  - can how buy fishes in bulk (all fish in your hand item stack)
+- Generally nerf selling fishes to Sam
+- Jess trades updates 
+  - add random upgrades from soph backpacks, storage, and drawer with random sell prices
+  - add sophisticated storage basic upgrade
+  - add drawer upgrades
+- Added some more materials for ticket duplication
+- Lantern can now be stonecutted into other lighting blocks
+- Torches can now be stonecutted into other lighting blocks
+- Ren now buys a stack of building material for a construction ticket. Use the construction ticket to duplicate other building materials
+- Players can no longer clear their menu orders, instead the ability is moved to a debug item
+- rigg now sell anvils
+- planks can now be stone-cut into fence, trapdoor, roof, stair, pressure plate, sign, and window
+- construction tickets can now be bundled like miles tickets
 # Farming Crossing 6 v0.0.3
 ## Mods Added:
 - all the compressed 
