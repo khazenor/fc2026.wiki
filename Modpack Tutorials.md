@@ -195,3 +195,10 @@ you have closed the hatch the good will pop out after you open the hatch again.
 - to place a photo shift right click a wall
 - shift right click a photo to resize and configure (hold shift to shrink)
 - shift right click an album to collect photos
+
+# Using the building bundles
+- A building supply bundle contains 6 different blocks in a pallet, a frame block, and 20 construction tickets
+- All blocks in the pallet and the frame block can be duplicated with construction tickets and miles tickets
+- You can cut the frame blocks into all kinds of shapes using a Framing Saw
+- You can even put the cut blocks back into the framing saw to combine into other shapes
+- Using framed shapes you can texture them into any blocks by right clicking them with a block

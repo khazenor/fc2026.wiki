@@ -1,3 +1,17 @@
+# Farming Crossing 6 v0.0.5
+## Mods Removed
+- tiny coal
+- carryon
+## Quests
+- Replaced shulker building bundles with bundle building bundles
+## FC features
+- Rigg
+  - now sells botany pots
+- Stonecutting
+  - planks now have tooltips saying they are stonecuttable
+- duplication
+  - framed blocks and copycat blocks
+
 # Farming Crossing 6 v0.0.4
 ## Mods removed 
 - better third person
