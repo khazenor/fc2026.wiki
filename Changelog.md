@@ -1,3 +1,25 @@
+# Farming Crossing 6 v0.0.6
+## Mods Added
+- better recipe books
+- configured defaults
+## Fixes
+- refined energistics disc quest rewards should work again
+## Config
+- configure controllable binding for recipe book pin recipe to right joystick press
+- updated start screen splash to splashes from FC5
+- updated minecraft start screen logo to Farming Crossing
+## Quests
+- added more cooking quest rewards to help with chicken and milk
+- add caking station tutorial
+- added 6 more variants for construction bundles
+## Shops
+- Rigg now sells all crops at 64 tix each
+- Pamela now sells meal containers
+## QoL
+- duplicate leaves from lets do mods and biomes
+- Tide notes can be crafted to paper in the crafting table
+- copper hopper can be crafted with copper ingots and logs
+
 # Farming Crossing 6 v0.0.5
 ## Mods Removed
 - tiny coal
