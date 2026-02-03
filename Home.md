@@ -19,6 +19,7 @@
 - Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a sawmill or a stonecutter
 - Ability to smith non-diamond tools and armors to diamond tier
 - Mushroom can be used a meat replacement
+- Ability to duplicate many flora items (flowers, vine, mushrooms et cetera) with bone meal in the crafting table
 
 ## Visual
 - Minecraft villagers look like animal villagers

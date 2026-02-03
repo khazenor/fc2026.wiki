@@ -202,3 +202,25 @@ you have closed the hatch the good will pop out after you open the hatch again.
 - You can cut the frame blocks into all kinds of shapes using a Framing Saw
 - You can even put the cut blocks back into the framing saw to combine into other shapes
 - Using framed shapes you can texture them into any blocks by right clicking them with a block
+
+# Using the brewing station
+To start brewing, place down the brewing station.
+
+Put the ingredients you looked up in JEI in to the basket by right clicking them in.
+
+After that put in some water by right clicking with a water bucket.
+
+Right click the stove with a coal to fire up the brewing machine
+
+
+=== BREWING PROCESS ===
+
+During the brewing process, you need to monitor the brewing station.
+
+If the temperature gauge is red, you need to cool it down with a bucket of water
+
+If the chimney is smoking, you need to add more coal to the stove.
+
+If the water runs out, you need to add more with a water bucket.
+
+If the water runs over, you need to remove some water with an empty bucket.

@@ -1,3 +1,28 @@
+# Farming Crossing 6 v0.0.8
+## Quests
+- added missing tutorial for brewing station
+- remove some duplicate quest rewards
+- minor fixes
+## FC
+- Fix laly giving a whole stack of copper for a stack of cobble
+- Nerf Yukkie's fruit to monster part trades
+- Planks can now be stone-cut into blinds and doors
+## QoL
+- You can now duplicate many flora items with bone meal in the crafting table
+- Material Duplication:
+  - Specialty wool
+  - petal blocks
+- You can now grow wild nettle in botany pots
+## Config
+- You can now grow orchard saplings in botany pots
+
+# Farming Crossing 6 v0.0.7
+## Fixes
+- Fixed broken task in "Making furniture" quest
+- Make sure there is not a way to spend tickets before moving in Sam to prevent soft lock
+## Quests
+- Added 6 more variants for construction bundles
+
 # Farming Crossing 6 v0.0.6
 ## Mods Added
 - better recipe books
