@@ -1,3 +1,32 @@
+# Farming Crossing 6 v0.0.10
+## Mods Added
+- obscuras panoramica
+- travelers titles
+- villager names
+## config
+- Added start screen panorama
+- updated Matan's skin
+- updated Yukkie's skin
+## Scripts
+- fix smithing rod recipe using vanilla rods
+## FC
+- Sam now sells bait
+- Support coconut and palm sprouts in collection and botany pots
+- Reorganize Rigg's collection trades by categories
+- Andre now sells bee spawn eggs and beehives
+
+# Farming Crossing 6 v0.0.9
+## Mods Removed
+- relics
+## Quests
+- add brewing quests for copper and netherite brewing station
+## configs
+- by default disable auto replant saplings and crops on item despawn
+  - delete the file in (`config\utilitix\features.json5`) to refresh this config
+- move around some inventory next gui buttons for refined energistics (`config/inventoryprofilesnext/integrationHints/player-defined.json`)
+- Added controller keybind for JEI bookmark recipe
+- Jess's skin fix
+
 # Farming Crossing 6 v0.0.8
 ## Quests
 - added missing tutorial for brewing station

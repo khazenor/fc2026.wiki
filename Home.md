@@ -28,6 +28,10 @@
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
 
+## Common Questions
+### ❓ My client crashes when I try to use the smithing table!
+- better recipe books seem to be causing this issue if it has pinned recipes. Disable pinned recipe in the settings by clicking on the gear icon in the recipe book and try again.
+
 ## Credits
 - Music customization credits to Az
 - Animal Villagers textures adopted with permission from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
