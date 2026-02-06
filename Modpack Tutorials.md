@@ -185,8 +185,14 @@ you have closed the hatch the good will pop out after you open the hatch again.
 - Hold right click with a fishing rod to wind up your fishing rod
 - Releasing right click will cast the rod
 - When a fish bites, a moving target appears.
-- Right click again with the target as close to the center as possible.
-- The closer to the center, the higher chance you will actually catch the fish.
+- Right click again with the target being inside the blue area.
+- If you click the targe inside the blue area, you'll catch the fish.
+
+## Fish sizes
+- Fishes will have their sizes labeled when you catch them
+- This makes them non-stackable by default
+- If you want to stack them, shift right click the fish in the air and it will clear the weight importation, making it stackable
+- Though if you do that, Sam will always offer the minimum price for that fish when you sell it to him.
 
 # Taking Photos with the Camera
 - To start taking photos, right click with the camera with paper in your inventory

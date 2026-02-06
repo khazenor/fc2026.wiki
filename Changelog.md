@@ -1,3 +1,30 @@
+# Farming Crossing 6 v0.1.0
+## Mods Updated
+- Tide
+- Let's do: Furniture
+- Let's do: farm and charm
+- Let's do: candlelight
+- Let's do: vinery
+- Let's do: Bakery
+- Let's do: Beach party
+- Let's do: Brewery
+- prefab
+- faster ladder climbing
+- emotecraft
+## Tide support updates
+- Sam's trades are updated
+- Updated fish collection quests and market trades
+- Update torn note to paper QoL recipe to fishy note to paper
+- Update selling fish to sam by taking in to account fish size
+- You can shift right click a fish in the air to reset their weight
+## Mod config/fixes
+- Disable right click to drink from vinery juices (they are interfering with customer orders)
+## Quests
+- Building bundles now also includes a prefab house for people who prefer not to build
+## FC Features
+- Make sure the catalog only works on the villager that moved in after the village expansion upgrade
+- fix debug item for clearing npc order not being in the game
+
 # Farming Crossing 6 v0.0.10
 ## Mods Added
 - obscuras panoramica
