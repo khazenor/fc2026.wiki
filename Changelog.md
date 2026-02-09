@@ -1,4 +1,53 @@
-v0.1.1
+# Farming Crossing 6 v0.1.2
+## Mods Updated
+- tide
+- entity model features
+- almanac
+- apothic attributes
+- apple skin
+- artifacts
+- balm
+- building wands
+- Camerapture
+- connectivity
+- farm and charm
+- controllable
+- crafting on a stick
+- create
+- create addition
+- cristellib
+- entity culling
+- extreme sound muffler
+- farming for blockheads
+- ferritecore
+- framed blocks
+- framework
+- ftb filter system
+- ftb library
+- ftb quests
+- ftb teams
+- ftb xmod compat
+- geckolib
+- jei
+- glassential renewed
+- incontrol
+- inventory profiles next
+- iris flywheel compat
+- Jade
+- leaky
+- lootr
+- oh the biomes weve gone
+- oh the trees youll grow
+- sophisticated backpacks
+- sophisticated core
+- sophisticated storage
+- supermartijn642corelib
+- xaero world map
+## FC:
+- Lower Sam's bait prices
+- Sam now sell natures compass and structure's compass
+
+# Farming Crossing 6 v0.1.1
 ## Mods Added
 - on screen keyboard
 - better than mending
