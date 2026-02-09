@@ -8,7 +8,7 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - As you explore, collect all sorts of flora you find to complete collection quests to get rewarded!
 
 ## 🐦 Observe many difference species of animals
-- Many animals are added from [[Let's Do] WilderNature (by satisfy)]("https://www.curseforge.com/minecraft/mc-mods/lets-do-wildernature")
+- Many animals are added from [[Let's Do] WilderNature (by satisfy)](https://www.curseforge.com/minecraft/mc-mods/lets-do-wildernature)
 - Completion quests are also defined for the animals! Gotta observe them all!
 
 ## 🍲 Cook up a storm using various ingredients you've collected during your travels
@@ -18,7 +18,7 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - As you cook more dishes, the better your reputation and the more your dishes are worth!
 
 ## 🐟 Take a step back and relax with some fishing
-- Fishing is completely overhauled with [Tide 2 (by Lightning64)]("https://www.curseforge.com/minecraft/mc-mods/tide")
+- Fishing is completely overhauled with [Tide 2 (by Lightning64)](https://www.curseforge.com/minecraft/mc-mods/tide)
 - More than 100 fishes to catch around the world and a minigame to play every time there is a catch
 - Lots of modpack specific integrations with fishing, including moving in a fishing shop villager that you can sell your fishes to.  The larger your catch the more they will be worth!
 
@@ -26,17 +26,17 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - 17 modpack specific npc's to invite to your world with custom background and dialogs
 - Each villager has custom trade logic that cycles very 10 mins
 - Miles Tickets can be earned with selling fishes, meals, and completing quests
-- Think you are a [Create]("https://www.curseforge.com/minecraft/mc-mods/create") expert? Earn tickets with automation challenges for crafting all of the different foods added by [Create Confectionery (by Furti_Two)]("https://www.curseforge.com/minecraft/mc-mods/create-confectionery")!
+- Think you are a [Create](https://www.curseforge.com/minecraft/mc-mods/create) expert? Earn tickets with automation challenges for crafting all of the different foods added by [Create Confectionery (by Furti_Two)](https://www.curseforge.com/minecraft/mc-mods/create-confectionery)!
 
 ## 🏠 Flex your building skills by building and decorating houses for your villagers
 - Each villager comes with a random building bundle from a list of curated block pallets
-- For people who don't have time to build, a prefab house is also provided for each villager [(from Prefab, by wuestman)]("https://www.curseforge.com/minecraft/mc-mods/prefab")
+- For people who don't have time to build, a prefab house is also provided for each villager [(from Prefab, by wuestman)](https://www.curseforge.com/minecraft/mc-mods/prefab)
 
 ## ⛺ Take peaceful strolls around your base without disturbance of monsters
 - [Hostile mobs do not spawn outside of spawners in overworld under normal difficulty](https://github.com/khazenor/fc2026/wiki/Selling-Food)
 
 ## 🎮 Relax and play on your couch with controller support
-- [Controllable]("https://www.curseforge.com/minecraft/mc-mods/controllable") and [On-Screen Keyboard]("https://www.curseforge.com/minecraft/mc-mods/on-screen-keyboard") and installed and [pre-configured for general play in this modpack](https://github.com/khazenor/fc2026/wiki/Modpack-Configs#controller-support)
+- [Controllable](https://www.curseforge.com/minecraft/mc-mods/controllable) and [On-Screen Keyboard](https://www.curseforge.com/minecraft/mc-mods/on-screen-keyboard) and installed and [pre-configured for general play in this modpack](https://github.com/khazenor/fc2026/wiki/Modpack-Configs#controller-support)
 
 ## 📈Work efficiently with many modpack specific quality of life features
 - [Building material duplication with Miles Tickets](https://github.com/khazenor/fc2026/wiki/Modpack-Specific-Features#building-material-duplication)
