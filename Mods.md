@@ -1,4 +1,3 @@
-# Mods:
 - [AC Digspot Suspicious Sand and Gravel (by LucitheAndroid)](https://www.curseforge.com/minecraft/texture-packs/ac-digspot-suspicious-sand-and-gravel)
 - [AI Improvements (by QueenOfMissiles)](https://www.curseforge.com/minecraft/mc-mods/ai-improvements)
 - [AddonsLib (by Samlegamer_)](https://www.curseforge.com/minecraft/mc-mods/addonslib)
