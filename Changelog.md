@@ -1,3 +1,39 @@
+v0.1.1
+## Mods Added
+- on screen keyboard
+- better than mending
+- armor stand shift swap
+## New Feature
+- after moving in all villagers you will get a "Full Settlement Certificate" using this item on a FC villager will give a 50% on all of their wares
+## Fixes:
+- Food sell price for people that have completed the cooking collection quests should now be correct
+- Fix repeatable ring of teleport quest not being a consume items task
+- Jess should no longer be selling infinite upgrades
+- All storage upgrades that Jess is selling should have tooltips saying she is selling it
+- Pingu's dialog is now fixed
+- Update donation ask hover text
+- Npc's should order glowberry tart slices instead of the whole tart
+## Tweaks:
+- disable getting a prefab house on spawn (delete config\Prefab.json to update)
+- on screen keyboard can be opened with left menu button, JEI bookmark is now set to right joystick button
+- moved inventory profiles buttons out of the way of the gui for many guis (delete config\inventoryprofilesnext\integrationHints\player-defined.json to update)
+- candlelight.omelet is renamed to "Crepes" due to how it was prepared
+- vinery fermentation now makes 4 wine each time instead of 1
+## Quests:
+- Give cooking for blockheads sink instead of bakery sink
+## Collection:
+- lavender and hibiscus are added to flora collections, supported in Rigg's market, and growable in botany pots
+- You can now grow ribwarts in the botany pot
+## Shops:
+- Rigg now sells:
+  - solidified experience
+  - books
+  - snow blocks
+- Elna now sells armor stands
+## QoL
+- mushroom patties can no longer be converted to fishes (to prevent infinite tixs), other meats should be supported now as well
+- craft bowls from logs
+
 # Farming Crossing 6 v0.1.0
 ## Mods Updated
 - Tide
@@ -8,6 +44,7 @@
 - Let's do: Bakery
 - Let's do: Beach party
 - Let's do: Brewery
+## Mods Added
 - prefab
 - faster ladder climbing
 - emotecraft
