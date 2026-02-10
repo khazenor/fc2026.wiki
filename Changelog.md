@@ -4,6 +4,8 @@
 ## Quests
 - added 2 more building bundles
 - added seashells to the flora collection
+- made building bundles choice reward vs random reward
+- fix spelling
 
 # Farming Crossing 6 v0.1.3
 ## Fixes
