@@ -1,3 +1,16 @@
+# Farming Crossing 6 v0.1.4
+## Fixes
+- add quick action for opening backpack back to controller support
+## Quests
+- added 2 more building bundles
+- added seashells to the flora collection
+
+# Farming Crossing 6 v0.1.3
+## Fixes
+- Fix cursefoge export and include many missing modpack files
+## Mods updated
+- bakery
+
 # Farming Crossing 6 v0.1.2
 ## Mods Updated
 - tide
