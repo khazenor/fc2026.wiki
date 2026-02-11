@@ -1,3 +1,4 @@
+![Farming Crossing 6](https://i.imgur.com/FwlXe2k.png)
 # Farming Crossing 6: Dinner Party!
 "Hi, it's me. Jess the Beaver! Thank you for your interest in our new Adventurer’s Settlement Package. I am so thrilled to be your trusted partner in building a brand new settlement from the ground up - your very own home sweet home!"
 
