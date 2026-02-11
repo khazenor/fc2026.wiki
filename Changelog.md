@@ -1,3 +1,9 @@
+# Farming Crossing 6 v0.2.1
+## Tweaks
+- Biomes in Oh the Biomes no longer have particles
+## Quests
+- Added tutorial texts for moving in villagers
+
 # Farming Crossing 6 v0.2.0
 ## Mods updated
 - farm and charm

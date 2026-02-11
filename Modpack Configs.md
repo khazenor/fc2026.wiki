@@ -19,3 +19,7 @@
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 - You can enable hostile mobs by simply setting your difficulty to hard.
 - If you want to play normal or easy with mobs, you can clear out the contents or delete the file `config\incontrol\spawn.json`
+
+# Biomes Particle remove
+- Biomes in Oh the Biomes no longer have their particles removed
+  - if you want to reenable particles, remove the folder `kubejs\data\biomeswevegone\worldgen\biome`
