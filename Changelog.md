@@ -1,3 +1,21 @@
+# Farming Crossing 6 v0.2.0
+## Mods updated
+- farm and charm
+- sophisticated storage
+## Tutorial tooltip hints added for
+- advanced netherite
+- betterTridents
+- cycle paintings
+- easy anvils
+- grind enchantments
+## Tutorial Quest added for
+- Better than mending
+- simply tools
+- double axes
+## QoL
+- planks can now be stoncutted to bridges
+- inventory profile next gui button moved for framing saw
+
 # Farming Crossing 6 v0.1.4
 ## Fixes
 - add quick action for opening backpack back to controller support
