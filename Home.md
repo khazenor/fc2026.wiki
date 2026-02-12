@@ -30,7 +30,7 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - Think you are a [Create](https://www.curseforge.com/minecraft/mc-mods/create) expert? Earn tickets with automation challenges for crafting all of the different foods added by [Create Confectionery (by Furti_Two)](https://www.curseforge.com/minecraft/mc-mods/create-confectionery)!
 
 ## 🏠 Flex your building skills by building and decorating houses for your villagers
-- Each villager comes with a random building bundle from a list of curated block pallets
+- Each villager comes with a choice of [building bundle from a list of curated block pallets](https://github.com/khazenor/fc2026/wiki/Building-Bundles)
 - For people who don't have time to build, a prefab house is also provided for each villager [(from Prefab, by wuestman)](https://www.curseforge.com/minecraft/mc-mods/prefab)
 
 ## ⛺ Take peaceful strolls around your base without disturbance of monsters
