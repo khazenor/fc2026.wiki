@@ -1,3 +1,9 @@
+# Farming Crossing 6 v0.2.2
+## Fixes
+- fix a fish tank duplication glitch when the tank is facing south or north
+## QoL
+- Cut furniture can be converted back to logs and planks using the crafting table.
+
 # Farming Crossing 6 v0.2.1
 ## Tweaks
 - Biomes in Oh the Biomes no longer have particles
