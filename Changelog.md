@@ -1,3 +1,11 @@
+# Farming Crossing 6 v1.0.0
+Official Release of Farming Crossing 6! 🎉🎉🎉
+Check out the curseforge modpack page or the modpack wiki (https://github.com/khazenor/fc2026/wiki) for all of the features!
+## Collections
+- added 3 more bushes to flora collection
+## Quests
+- minor update to material duplication quest
+
 # Farming Crossing 6 v0.2.2
 ## Fixes
 - fix a fish tank duplication glitch when the tank is facing south or north
