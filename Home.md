@@ -59,6 +59,9 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 ### ❓ I would like to submit a translation!
 - [Follow the instruction specified here to submit translation](https://github.com/khazenor/fc2026/wiki/Translation-Instructions).  Thank you so much for contributing!
 
+## Translations
+- ko_kr translations provided by _StraberrySushi
+
 ## Credits
 - Music customization credits to Az
 - Animal Villagers textures adopted with permission from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)

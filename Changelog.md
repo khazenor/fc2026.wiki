@@ -1,3 +1,11 @@
+# Farming Crossing 6 v1.0.1
+## Mods Added
+- Xaero's minimap
+## Collections
+- Palm Saplings added to Flora collections
+## Translations
+- ko_kr translations provided by _StraberrySushi.  Thank you so much!
+
 # Farming Crossing 6 v1.0.0
 Official Release of Farming Crossing 6! 🎉🎉🎉
 
