@@ -34,7 +34,7 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - For people who don't have time to build, a prefab house is also provided for each villager [(from Prefab, by wuestman)](https://www.curseforge.com/minecraft/mc-mods/prefab)
 
 ## ⛺ Take peaceful strolls around your base without disturbance of monsters
-- [Hostile mobs do not spawn outside of spawners in overworld under normal difficulty](https://github.com/khazenor/fc2026/wiki/Selling-Food)
+- [Hostile mobs do not spawn outside of spawners in overworld under normal difficulty](https://github.com/khazenor/fc2026/wiki/Modpack-Configs#hostile-mob-disable)
 
 ## 🎮 Relax and play on your couch with controller support
 - [Controllable](https://www.curseforge.com/minecraft/mc-mods/controllable) and [On-Screen Keyboard](https://www.curseforge.com/minecraft/mc-mods/on-screen-keyboard) and installed and [pre-configured for general play in this modpack](https://github.com/khazenor/fc2026/wiki/Modpack-Configs#controller-support)
