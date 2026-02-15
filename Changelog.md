@@ -1,3 +1,20 @@
+# Farming Crossing 6 v1.0.2
+## Mods Added:
+- refined storage jei integration
+- ftb essentials
+## Mods Updated:
+- bakery
+- farm and charm
+- refined storage
+- shoulder surfing
+- mcw doors
+## Fixes
+- Diamond ingot smithing now should properly retain enchantments
+- Shift clicking a fish to reset size now displays a confirmation message
+- Most items from Sam's shop should not be craftable anymore (They are not meant to be Sam exclusives)
+## QoL
+- You can now sell all fishes in the fishing satchel to Sam at once by right clicking sam with the satchel in your main hand
+
 # Farming Crossing 6 v1.0.1
 ## Mods Added
 - Xaero's minimap
