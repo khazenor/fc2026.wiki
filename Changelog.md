@@ -11,7 +11,7 @@
 ## Fixes
 - Diamond ingot smithing now should properly retain enchantments
 - Shift clicking a fish to reset size now displays a confirmation message
-- Most items from Sam's shop should not be craftable anymore (They are not meant to be Sam exclusives)
+- Most items from Sam's shop should not be craftable anymore (They are meant to be Sam exclusives)
 ## QoL
 - You can now sell all fishes in the fishing satchel to Sam at once by right clicking sam with the satchel in your main hand
 
