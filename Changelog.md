@@ -1,3 +1,14 @@
+# Farming Crossing 6 v1.0.3
+## Mods Removed
+- better recipe book
+## Mods Added
+- Show my recipes
+## Updates
+- updated ko_kr translations
+## Improvements
+- Sam will now buy fishes from the nether and the end
+- Basalt is added to the mineral collection
+
 # Farming Crossing 6 v1.0.2
 ## Mods Added:
 - refined storage jei integration
