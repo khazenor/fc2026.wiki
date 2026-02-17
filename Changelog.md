@@ -1,4 +1,7 @@
 # Farming Crossing 6 v1.0.4
+## Mods Updated
+- farm and charm
+- bakery
 ## Fixes
 - Fix korean translation being shown outside of korean localization for some cases (thank you _StraberrySushi!)
 - info items sold my Sam like natures compass and climate gauge are now craftable
