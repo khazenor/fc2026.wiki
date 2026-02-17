@@ -1,3 +1,11 @@
+# Farming Crossing 6 v1.0.4
+## Fixes
+- Fix korean translation being shown outside of korean localization for some cases (thank you _StraberrySushi!)
+- info items sold my Sam like natures compass and climate gauge are now craftable
+- Sam now will not attempt to buy fishes from your satchel if its empty
+## Updates
+- Laly now trades copper for construction tickets
+
 # Farming Crossing 6 v1.0.3
 ## Mods Removed
 - better recipe book
