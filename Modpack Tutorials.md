@@ -61,12 +61,12 @@ with an empty hand to craft
 - Using Jam on it -> Make a cake
 
 
-# How to use the meadow cooking caldron
-- place the frame
+# How to use the meadow cooking pot
+- place the stove
 
-- right click the frame with the caldron in your hand
+- place the cooking pot on top of the stove
 
-- right click the caldron to access its gui
+- right click the cooking pot to access its gui
 
 - put a filled water bucket into the water input slot on the right
 

@@ -1,3 +1,40 @@
+# Farming Crossing 6 v1.0.5
+## Mods removed
+- armor stand shift swap
+- bridging mod
+- horses can swim
+- inventory profiles next
+- right click harvest
+- show my recipes
+## Mods Added
+- Quark
+- Quark Oddities
+- Zeta
+## Mods Updated
+- meadow
+- waystones
+## Quark Addition Notes:
+- Collection quests has been slightly re-done with the addition of this mod, you might lose a little bit of progress on your collections (most of your collection progress should still be fine)
+- This mod does come with some world generation. If you have an existing world, you would need to travel to un-generated chunks to see the new world generation
+- disabled stonelings and the forgotten
+- supported woods in plank and log cutting
+- disabled monster boxes
+## Meadow Update Notes:
+- follow item ids are updated, you might need to have them in your inventory again to register for menu food sell item price
+   - meadow:cheese_wheel
+   - meadow:sheep_cheese_wheel
+   - meadow:goat_cheese_wheel
+   - meadow:buffalo_cheese_wheel
+   - meadow:grain_cheese_wheel
+   - meadow:roasted_buffalo_ham
+- alpine_birch_log and pine_log are now duplicable
+## Updates
+- Cassowaries should no longer spawn in normal and easy difficulties
+- Mushroom stem should now be duplicable with tickets
+- Zombie sieges should now be disabled
+- Several large collection subcollection in collection quest are broken into small collections
+- Added JEI description to explaining how to get miles tickets
+
 # Farming Crossing 6 v1.0.4
 ## Mods Updated
 - farm and charm

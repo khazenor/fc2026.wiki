@@ -54,12 +54,12 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
 
 ## Common Questions
-### ❓ My client crashes when I try to use the smithing table!
-- better recipe books seem to be causing this issue if it has pinned recipes. Disable pinned recipe in the settings by clicking on the gear icon in the recipe book and try again.
 ### ❓ My Create contraptions are invisible!
 - try running the command `/flywheel backend off` and see if they are visible again
 ### ❓ I would like to submit a translation!
 - [Follow the instruction specified here to submit translation](https://github.com/khazenor/fc2026/wiki/Translation-Instructions).  Thank you so much for contributing!
+### ❓ How do I get Miles Tickets?
+- [You can find a wiki page with ways to earn miles tickets here](https://github.com/khazenor/fc2026/wiki/How-to-Obtain-Miles-Tickets)
 
 ## Translations
 - ko_kr translations provided by _StraberrySushi
