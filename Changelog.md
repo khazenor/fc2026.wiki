@@ -1,4 +1,4 @@
-# Farming Crossing 6 v1.0.5
+# Farming Crossing 6 v1.1.0
 ## Mods removed
 - armor stand shift swap
 - bridging mod
@@ -10,9 +10,17 @@
 - Quark
 - Quark Oddities
 - Zeta
+- Adorable Hamster Pets
+- Fzzy config
 ## Mods Updated
 - meadow
+- brewery
+- candlelight
+- farm and charm
+- herbal brews
 - waystones
+- entity model features
+- entity texture features
 ## Quark Addition Notes:
 - Collection quests has been slightly re-done with the addition of this mod, you might lose a little bit of progress on your collections (most of your collection progress should still be fine)
 - This mod does come with some world generation. If you have an existing world, you would need to travel to un-generated chunks to see the new world generation
