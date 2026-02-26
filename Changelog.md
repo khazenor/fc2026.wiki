@@ -1,3 +1,22 @@
+# Farming Crossing 6 v1.1.1
+## Mods added
+- inventory profile next
+## Mod Updated
+- beach party
+- candlelight
+- meadow
+- farming for blockheads
+- mcw bridges
+- lootr
+- client crafting
+- bookshelf
+## Updates
+- Updated ko_kr quest translations (thank you _StraberrySushi!)
+- disabled quark "Automatic Tool Restock", "inventory sorting", and "Easy Transferring" in favor of inventory profile next
+- cobbled limestone and basalt are now duplicable with tickets
+- buffs some of Laly's ore processing trades
+- cheese from adorable hamster pets can now be crafted normally
+
 # Farming Crossing 6 v1.1.0
 ## Mods removed
 - armor stand shift swap
