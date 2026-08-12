@@ -1,3 +1,32 @@
+# Farming Crossing 6 v1.1.6
+- Fix "Flight Assist for Building" quest requiring flight blocks
+- Chinese translation support (Thank you VM Chinese Translation Group, CoolFairyCirno69, Cat, CarKuno)
+
+# Farming Crossing 6 v1.1.5
+- Modify Farmers Bread recipe so Crusty Bread and Bakers Bread can be made using the stove
+
+# Farming Crossing 6 v1.1.4
+## Mods Removed
+- leaky
+
+# Farming Crossing 6 v1.1.3
+## Mods Updated
+- lets do candlelight
+- lets do brewery
+- lets do farm and charm
+- lets do furniture
+- ecliptic seasons
+
+# Farming Crossing 6 v1.1.2
+## Mods Added
+- ecliptic seasons
+## Mods Updated
+- on screen keyboard
+## Updated
+- Deliver adorable hamster guide book on first log in to prevent server message from mod about not having the guide book
+## Fixes
+- Fix strawberry oatmeal not being craftable
+
 # Farming Crossing 6 v1.1.1
 ## Mods added
 - inventory profile next
