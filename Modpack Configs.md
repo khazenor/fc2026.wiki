@@ -36,3 +36,6 @@
 The scripts should read through all of the minecraft ids provided in the furniture list file and assign them to a wood type if the item name contains a wood name.
 
 After your done I suggest reverting the change to `is_dev_helper.js` back to `const isDev = Platform.isLoaded('probejs')` so your minecraft doesn't try to re-evaluate the recipes every time you load up the world.
+
+## If you want to make this available for other modpacks
+You need to copy the feature folder from `kubejs\startup_scripts\src\core_mechanics\stone_cutting` and my custom kubeJS library scripts from `kubejs\startup_scripts\library` to somewhere in your `kubejs\startup_scripts` folder of your modpack.  I've never tested this so be warned it might work.
