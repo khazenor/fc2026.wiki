@@ -60,7 +60,7 @@ Welcome to Farming Crossing 6!  A cozy collectathon inspired by Animal Crossing!
 - [Follow the instruction specified here to submit translation](https://github.com/khazenor/fc2026/wiki/Translation-Instructions).  Thank you so much for contributing!
 ### ❓ How do I get Miles Tickets?
 - [You can find a wiki page with ways to earn miles tickets here](https://github.com/khazenor/fc2026/wiki/How-to-Obtain-Miles-Tickets)
-### How do I add new recipes for furniture cutting?
+### ❓ How do I add new recipes for furniture cutting?
 - It's a pretty involved process but you can find the steps [here](https://github.com/khazenor/fc2026/wiki/Modpack-Configs#how-do-i-add-new-recipes-for-furniture-cutting)
 
 ## Translations
