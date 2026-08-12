@@ -23,3 +23,16 @@
 # Biomes Particle remove
 - Biomes in Oh the Biomes no longer have their particles removed
   - if you want to reenable particles, remove the folder `kubejs\data\biomeswevegone\worldgen\biome`
+
+# How do I add new recipes for furniture cutting?
+
+1) Enable dev features by modifying `kubejs\startup_scripts\library\kube_js\is_dev_helper.js` to `const isDev = true`
+2) Add the minecraft id's you want to be considered into the stonecutting recipes to `kubejs\startup_scripts\src\core_mechanics\stone_cutting\furniture_cutting\furniture_list.js`
+
+3) open minecraft and open a world (if on server just start the server) 
+4) exit world and close minecraft (or close the server)
+5) open minecraft and open the world you want to play (or start the server again)
+
+The scripts should read through all of the minecraft ids provided in the furniture list file and assign them to a wood type if the item name contains a wood name.
+
+After your done I suggest reverting the change to `is_dev_helper.js` back to `const isDev = Platform.isLoaded('probejs')` so your minecraft doesn't try to re-evaluate the recipes every time you load up the world.
